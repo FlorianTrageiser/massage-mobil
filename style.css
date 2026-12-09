@@ -55,6 +55,7 @@ h3{font-size:clamp(22px,2vw,26px)}
 .stack{display:flex;flex-direction:column;gap:20px}
 .center{text-align:center;align-items:center}
 .bar{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.bar>.btns:only-child{margin-left:auto}
 
 /* Raster */
 .grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,72px);align-items:center}
